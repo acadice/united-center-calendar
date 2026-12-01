@@ -6,17 +6,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:Chicago Blackhawks vs. Minnesota Wild
-DTSTART;TZID=America/Chicago:20261129T130000
-UID:vvG18Z_2e8jMxu@venue-calendar
-DESCRIPTION:Type: Sports\nGenre: Hockey\nSub-genre: NHL\nTickets: https://
- www.ticketmaster.com/chicago-blackhawks-vs-minnesota-wild-chicago-illinois
- -11-29-2026/event/040064F09073788D
-LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL 60612
-URL:https://www.ticketmaster.com/chicago-blackhawks-vs-minnesota-wild-chic
- ago-illinois-11-29-2026/event/040064F09073788D
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Brent Faiyaz Live: I Spent The Night With Brent Faiyaz
 DTSTART;TZID=America/Chicago:20261130T200000
 UID:vv1A7ZkfwGkda-Klv@venue-calendar
