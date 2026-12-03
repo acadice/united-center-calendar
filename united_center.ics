@@ -1207,6 +1207,17 @@ URL:https://www.ticketmaster.com/lizzy-mcalpine-the-over-country-tour-chic
  ago-illinois-06-29-2027/event/04006535AADD9CC0
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Slayyyter: wor$t man in the world tour
+DTSTART;TZID=America/Chicago:20270701T200000
+UID:vv1A7Zk4fGkd2xlWC@venue-calendar
+DESCRIPTION:Type: Music\nGenre: Pop\nSub-genre: Electro Pop\nTickets: http
+ s://www.ticketmaster.com/slayyyter-wort-man-in-the-world-chicago-illinois-
+ 07-01-2027/event/04006554CF8ABF4E
+LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL 60612
+URL:https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-chicago-i
+ llinois-07-01-2027/event/04006554CF8ABF4E
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Windy City Smokeout
 DTSTART;TZID=America/Chicago:20270708T130000
 UID:Z7r9jZ1AAek_4@venue-calendar
