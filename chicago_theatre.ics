@@ -7,27 +7,6 @@ X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
 SUMMARY:An Evening with Lord Huron
-DTSTART;TZID=America/Chicago:20261208T200000
-UID:vvG1jZ_2U-ES7s@venue-calendar
-DESCRIPTION:Type: Music\nGenre: Rock\nSub-genre: Alternative Rock\nTickets
- : https://www.ticketmaster.com/an-evening-with-lord-huron-chicago-illinois
- -12-08-2026/event/070064FDA19F3131\n\nPLEASE NOTE: Pricing is all-in and i
- ncludes fees (before taxes if applicable). By purchasing tickets to this e
- vent\, you agree to abide by the health and safety measures in effect at t
- he time of the event. Government mandates\, venue protocols\, and event re
- quirements are subject to change. For more information\, please search you
- r event on www.chicagotheatre.com. This event may have immersive elements
- \, which may include flashing or strobe lights\, intense lighting\, visual
-  effects\, loud noises\, smoke and/or fog. Such elements may aggravate cer
- tain medical or physical conditions\, and guests should take this into con
- sideration if they have a history of discomfort or physical symptoms when 
- experiencing these elements.
-LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
-URL:https://www.ticketmaster.com/an-evening-with-lord-huron-chicago-illino
- is-12-08-2026/event/070064FDA19F3131
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:An Evening with Lord Huron
 DTSTART;TZID=America/Chicago:20261209T200000
 UID:vvG1jZ_2U-JK7l@venue-calendar
 DESCRIPTION:Type: Music\nGenre: Rock\nSub-genre: Alternative Rock\nTickets
@@ -501,6 +480,27 @@ URL:https://www.ticketmaster.com/roger-waters-presents-legacy-a-pink-chica
  go-illinois-03-06-2027/event/07006539B9336A89
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ronnie Wood And His Ammo Band
+DTSTART;TZID=America/Chicago:20270311T200000
+UID:vv1FjZ_b1fv3ZdCu2@venue-calendar
+DESCRIPTION:Type: Music\nGenre: Rock\nSub-genre: Pop\nTickets: https://www
+ .ticketmaster.com/ronnie-wood-and-his-ammo-band-chicago-illinois-03-11-202
+ 7/event/0700658294052DCE\n\nPLEASE NOTE: Pricing is all-in and includes fe
+ es (before taxes if applicable). By purchasing tickets to this event\, you
+  agree to abide by the health and safety measures in effect at the time of
+  the event. Government mandates\, venue protocols\, and event requirements
+  are subject to change. For more information\, please search your event on
+  www.chicagotheatre.com. This event may have immersive elements\, which ma
+ y include flashing or strobe lights\, intense lighting\, visual effects\, 
+ loud noises\, smoke and/or fog. Such elements may aggravate certain medica
+ l or physical conditions\, and guests should take this into consideration 
+ if they have a history of discomfort or physical symptoms when experiencin
+ g these elements.
+LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
+URL:https://www.ticketmaster.com/ronnie-wood-and-his-ammo-band-chicago-ill
+ inois-03-11-2027/event/0700658294052DCE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Basement Yard Live
 DTSTART;TZID=America/Chicago:20270312T200000
 UID:vvG1jZ_GpL87gr@venue-calendar
@@ -679,6 +679,27 @@ URL:https://www.ticketmaster.com/strangers-friends-and-lovers-a-night-chic
  ago-illinois-04-23-2027/event/07006541E4707ED4
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Dropout Improv 2027 US Tour
+DTSTART;TZID=America/Chicago:20270424T210000
+UID:vv1A6ZkpvGkd-5AM1@venue-calendar
+DESCRIPTION:Type: Arts & Theatre\nGenre: Performance Art\nTickets: https:/
+ /www.ticketmaster.com/dropout-improv-2027-us-tour-chicago-illinois-04-24-2
+ 027/event/07006581E12C5DCA\n\nPLEASE NOTE: Pricing is all-in and includes 
+ fees (before taxes if applicable). By purchasing tickets to this event\, y
+ ou agree to abide by the health and safety measures in effect at the time 
+ of the event. Government mandates\, venue protocols\, and event requiremen
+ ts are subject to change. For more information\, please search your event 
+ on www.chicagotheatre.com. This event may have immersive elements\, which 
+ may include flashing or strobe lights\, intense lighting\, visual effects
+ \, loud noises\, smoke and/or fog. Such elements may aggravate certain med
+ ical or physical conditions\, and guests should take this into considerati
+ on if they have a history of discomfort or physical symptoms when experien
+ cing these elements.
+LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
+URL:https://www.ticketmaster.com/dropout-improv-2027-us-tour-chicago-illin
+ ois-04-24-2027/event/07006581E12C5DCA
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Conversations With Nick Cave
 DTSTART;TZID=America/Chicago:20270426T193000
 UID:vv1kvYvPbyGAuJd8k@venue-calendar
@@ -725,6 +746,27 @@ URL:https://www.ticketmaster.com/stewart-copeland-police-deranged-chicago-
  illinois-04-30-2027/event/07006564CC756805
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:CROWDED HOUSE - The Far Beyond Tour 2027
+DTSTART;TZID=America/Chicago:20270508T193000
+UID:vv1kvYvPOtGA17Ve1@venue-calendar
+DESCRIPTION:Type: Music\nGenre: Rock\nSub-genre: Alternative Rock\nTickets
+ : https://www.ticketmaster.com/crowded-house-the-far-beyond-tour-chicago-i
+ llinois-05-08-2027/event/070065829A13408A\n\nPLEASE NOTE: Pricing is all-i
+ n and includes fees (before taxes if applicable). By purchasing tickets to
+  this event\, you agree to abide by the health and safety measures in effe
+ ct at the time of the event. Government mandates\, venue protocols\, and e
+ vent requirements are subject to change. For more information\, please sea
+ rch your event on www.chicagotheatre.com. This event may have immersive el
+ ements\, which may include flashing or strobe lights\, intense lighting\, 
+ visual effects\, loud noises\, smoke and/or fog. Such elements may aggrava
+ te certain medical or physical conditions\, and guests should take this in
+ to consideration if they have a history of discomfort or physical symptoms
+  when experiencing these elements.
+LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
+URL:https://www.ticketmaster.com/crowded-house-the-far-beyond-tour-chicago
+ -illinois-05-08-2027/event/070065829A13408A
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Carly Rae Jepsen: Day and Night Tour
 DTSTART;TZID=America/Chicago:20270521T193000
 UID:vv17jZ_KGkBBDISc@venue-calendar
@@ -744,6 +786,48 @@ DESCRIPTION:Type: Music\nGenre: Pop\nSub-genre: Electro Pop\nTickets: http
 LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
 URL:https://www.ticketmaster.com/carly-rae-jepsen-day-and-night-chicago-il
  linois-05-21-2027/event/0700653EBAEE8CED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sarah Silverman Live
+DTSTART;TZID=America/Chicago:20270612T190000
+UID:vv1A6ZkpdGkew5Pc9@venue-calendar
+DESCRIPTION:Type: Arts & Theatre\nGenre: Comedy\nTickets: https://www.tick
+ etmaster.com/sarah-silverman-live-chicago-illinois-06-12-2027/event/070065
+ 83B22E5B57\n\nPLEASE NOTE: Pricing is all-in and includes fees (before tax
+ es if applicable). By purchasing tickets to this event\, you agree to abid
+ e by the health and safety measures in effect at the time of the event. Go
+ vernment mandates\, venue protocols\, and event requirements are subject t
+ o change. For more information\, please search your event on www.chicagoth
+ eatre.com. This event may have immersive elements\, which may include flas
+ hing or strobe lights\, intense lighting\, visual effects\, loud noises\, 
+ smoke and/or fog. Such elements may aggravate certain medical or physical 
+ conditions\, and guests should take this into consideration if they have a
+  history of discomfort or physical symptoms when experiencing these elemen
+ ts.
+LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
+URL:https://www.ticketmaster.com/sarah-silverman-live-chicago-illinois-06-
+ 12-2027/event/07006583B22E5B57
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jim Jefferies: Son Of A Carpenter
+DTSTART;TZID=America/Chicago:20270618T190000
+UID:vv1kvYvPrFGACJ-SN@venue-calendar
+DESCRIPTION:Type: Arts & Theatre\nGenre: Comedy\nTickets: https://www.tick
+ etmaster.com/jim-jefferies-son-of-a-carpenter-chicago-illinois-06-18-2027/
+ event/070065788E9A1CE3\n\nPLEASE NOTE: Pricing is all-in and includes fees
+  (before taxes if applicable). By purchasing tickets to this event\, you a
+ gree to abide by the health and safety measures in effect at the time of t
+ he event. Government mandates\, venue protocols\, and event requirements a
+ re subject to change. For more information\, please search your event on w
+ ww.chicagotheatre.com. This event may have immersive elements\, which may 
+ include flashing or strobe lights\, intense lighting\, visual effects\, lo
+ ud noises\, smoke and/or fog. Such elements may aggravate certain medical 
+ or physical conditions\, and guests should take this into consideration if
+  they have a history of discomfort or physical symptoms when experiencing 
+ these elements.
+LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
+URL:https://www.ticketmaster.com/jim-jefferies-son-of-a-carpenter-chicago-
+ illinois-06-18-2027/event/070065788E9A1CE3
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eric Andre: Subtle
@@ -914,6 +998,69 @@ DESCRIPTION:Type: Music\nGenre: Rock\nSub-genre: Pop\nTickets: https://www
 LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
 URL:https://www.ticketmaster.com/yusuf-cat-stevens-cat-on-the-chicago-illi
  nois-09-28-2027/event/070062B0F8105896
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JOSH JOHNSON'S COMEDY BAND CAMP
+DTSTART;TZID=America/Chicago:20271001T190000
+UID:vv1A6ZkpeGkdK4MpS@venue-calendar
+DESCRIPTION:Type: Arts & Theatre\nGenre: Comedy\nTickets: https://www.tick
+ etmaster.com/josh-johnsons-comedy-band-camp-chicago-illinois-10-01-2027/ev
+ ent/07006582D35775B3\n\nPLEASE NOTE: Pricing is all-in and includes fees (
+ before taxes if applicable). By purchasing tickets to this event\, you agr
+ ee to abide by the health and safety measures in effect at the time of the
+  event. Government mandates\, venue protocols\, and event requirements are
+  subject to change. For more information\, please search your event on www
+ .chicagotheatre.com. This event may have immersive elements\, which may in
+ clude flashing or strobe lights\, intense lighting\, visual effects\, loud
+  noises\, smoke and/or fog. Such elements may aggravate certain medical or
+  physical conditions\, and guests should take this into consideration if t
+ hey have a history of discomfort or physical symptoms when experiencing th
+ ese elements.
+LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
+URL:https://www.ticketmaster.com/josh-johnsons-comedy-band-camp-chicago-il
+ linois-10-01-2027/event/07006582D35775B3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JOSH JOHNSON'S COMEDY BAND CAMP
+DTSTART;TZID=America/Chicago:20271002T170000
+UID:vv1A6ZkpeGkdKb9pD@venue-calendar
+DESCRIPTION:Type: Arts & Theatre\nGenre: Comedy\nTickets: https://www.tick
+ etmaster.com/josh-johnsons-comedy-band-camp-chicago-illinois-10-02-2027/ev
+ ent/07006582D36175BB\n\nPLEASE NOTE: Pricing is all-in and includes fees (
+ before taxes if applicable). By purchasing tickets to this event\, you agr
+ ee to abide by the health and safety measures in effect at the time of the
+  event. Government mandates\, venue protocols\, and event requirements are
+  subject to change. For more information\, please search your event on www
+ .chicagotheatre.com. This event may have immersive elements\, which may in
+ clude flashing or strobe lights\, intense lighting\, visual effects\, loud
+  noises\, smoke and/or fog. Such elements may aggravate certain medical or
+  physical conditions\, and guests should take this into consideration if t
+ hey have a history of discomfort or physical symptoms when experiencing th
+ ese elements.
+LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
+URL:https://www.ticketmaster.com/josh-johnsons-comedy-band-camp-chicago-il
+ linois-10-02-2027/event/07006582D36175BB
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JOSH JOHNSON'S COMEDY BAND CAMP
+DTSTART;TZID=America/Chicago:20271002T203000
+UID:vv1A6ZkpeGkdK96pz@venue-calendar
+DESCRIPTION:Type: Arts & Theatre\nGenre: Comedy\nTickets: https://www.tick
+ etmaster.com/josh-johnsons-comedy-band-camp-chicago-illinois-10-02-2027/ev
+ ent/07006582D35C75B8\n\nPLEASE NOTE: Pricing is all-in and includes fees (
+ before taxes if applicable). By purchasing tickets to this event\, you agr
+ ee to abide by the health and safety measures in effect at the time of the
+  event. Government mandates\, venue protocols\, and event requirements are
+  subject to change. For more information\, please search your event on www
+ .chicagotheatre.com. This event may have immersive elements\, which may in
+ clude flashing or strobe lights\, intense lighting\, visual effects\, loud
+  noises\, smoke and/or fog. Such elements may aggravate certain medical or
+  physical conditions\, and guests should take this into consideration if t
+ hey have a history of discomfort or physical symptoms when experiencing th
+ ese elements.
+LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
+URL:https://www.ticketmaster.com/josh-johnsons-comedy-band-camp-chicago-il
+ linois-10-02-2027/event/07006582D35C75B8
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Iliza Shlesinger: Free Nights & Weekends
