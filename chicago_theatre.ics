@@ -7,27 +7,6 @@ X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
 SUMMARY:Brett Eldredge: Glow 10 Year Anniversary Tour
-DTSTART;TZID=America/Chicago:20261210T200000
-UID:vvG1jZ_23Nn3jv@venue-calendar
-DESCRIPTION:Type: Music\nGenre: Country\nTickets: https://www.ticketmaster
- .com/brett-eldredge-glow-10-year-anniversary-chicago-illinois-12-10-2026/e
- vent/070064F4A3A92701\n\nPLEASE NOTE: Pricing is all-in and includes fees 
- (before taxes if applicable). By purchasing tickets to this event\, you ag
- ree to abide by the health and safety measures in effect at the time of th
- e event. Government mandates\, venue protocols\, and event requirements ar
- e subject to change. For more information\, please search your event on ww
- w.chicagotheatre.com. This event may have immersive elements\, which may i
- nclude flashing or strobe lights\, intense lighting\, visual effects\, lou
- d noises\, smoke and/or fog. Such elements may aggravate certain medical o
- r physical conditions\, and guests should take this into consideration if 
- they have a history of discomfort or physical symptoms when experiencing t
- hese elements.
-LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
-URL:https://www.ticketmaster.com/brett-eldredge-glow-10-year-anniversary-c
- hicago-illinois-12-10-2026/event/070064F4A3A92701
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Brett Eldredge: Glow 10 Year Anniversary Tour
 DTSTART;TZID=America/Chicago:20261211T200000
 UID:vvG1jZ_23Nlwj3@venue-calendar
 DESCRIPTION:Type: Music\nGenre: Country\nTickets: https://www.ticketmaster
