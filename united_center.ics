@@ -6,28 +6,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:Chicago Bulls vs. Houston Rockets
-DTSTART;TZID=America/Chicago:20261213T170000
-UID:vv178Z_8GkDIcesK@venue-calendar
-DESCRIPTION:Type: Sports\nGenre: Basketball\nSub-genre: NBA\nTickets: http
- s://www.ticketmaster.com/chicago-bulls-vs-houston-rockets-chicago-illinois
- -12-13-2026/event/0400650EE8B42C53
-LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL 60612
-URL:https://www.ticketmaster.com/chicago-bulls-vs-houston-rockets-chicago-
- illinois-12-13-2026/event/0400650EE8B42C53
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Chicago Bulls vs. Miami Heat
-DTSTART;TZID=America/Chicago:20261214T190000
-UID:vv178Z_8GkDIm3s0@venue-calendar
-DESCRIPTION:Type: Sports\nGenre: Basketball\nSub-genre: NBA\nTickets: http
- s://www.ticketmaster.com/chicago-bulls-vs-miami-heat-chicago-illinois-12-1
- 4-2026/event/0400650EE8B92C64
-LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL 60612
-URL:https://www.ticketmaster.com/chicago-bulls-vs-miami-heat-chicago-illin
- ois-12-14-2026/event/0400650EE8B92C64
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Chicago Bulls vs. Utah Jazz
 DTSTART;TZID=America/Chicago:20261216T190000
 UID:vv178Z_8GkDIRxsB@venue-calendar
