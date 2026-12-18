@@ -99,10 +99,10 @@ URL:https://www.ticketmaster.com/marcello-hernandez-chicago-illinois-01-09
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Marcello Hernández
-DTSTART;TZID=America/Chicago:20270110T170000
+DTSTART;TZID=America/Chicago:20270115T190000
 UID:vv1A6Zk4MGkdKrI7B@venue-calendar
 DESCRIPTION:Type: Arts & Theatre\nGenre: Comedy\nTickets: https://www.tick
- etmaster.com/marcello-hernandez-chicago-illinois-01-10-2027/event/07006577
+ etmaster.com/marcello-hernandez-chicago-illinois-01-15-2027/event/07006577
  D37A813A\n\nPLEASE NOTE: Pricing is all-in and includes fees (before taxes
   if applicable). Mature Audiences Only: Ages 16+. ARRIVE EARLY: Please arr
  ive 60-minutes prior to showtime. All packages\, including briefcases and 
@@ -117,15 +117,15 @@ DESCRIPTION:Type: Arts & Theatre\nGenre: Comedy\nTickets: https://www.tick
   consideration if they have a history of discomfort or physical symptoms w
  hen experiencing these elements.
 LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
-URL:https://www.ticketmaster.com/marcello-hernandez-chicago-illinois-01-10
+URL:https://www.ticketmaster.com/marcello-hernandez-chicago-illinois-01-15
  -2027/event/07006577D37A813A
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Marcello Hernández
-DTSTART;TZID=America/Chicago:20270110T200000
+DTSTART;TZID=America/Chicago:20270115T220000
 UID:vv1A6Zk4MGkdKObA3@venue-calendar
 DESCRIPTION:Type: Arts & Theatre\nGenre: Comedy\nTickets: https://www.tick
- etmaster.com/marcello-hernandez-chicago-illinois-01-10-2027/event/07006577
+ etmaster.com/marcello-hernandez-chicago-illinois-01-15-2027/event/07006577
  D3818152\n\nPLEASE NOTE: Pricing is all-in and includes fees (before taxes
   if applicable). Mature Audiences Only: Ages 16+. ARRIVE EARLY: Please arr
  ive 60-minutes prior to showtime. All packages\, including briefcases and 
@@ -140,7 +140,7 @@ DESCRIPTION:Type: Arts & Theatre\nGenre: Comedy\nTickets: https://www.tick
   consideration if they have a history of discomfort or physical symptoms w
  hen experiencing these elements.
 LOCATION:Chicago Theatre\, 175 N State St\, Chicago\, IL 60601
-URL:https://www.ticketmaster.com/marcello-hernandez-chicago-illinois-01-10
+URL:https://www.ticketmaster.com/marcello-hernandez-chicago-illinois-01-15
  -2027/event/07006577D3818152
 END:VEVENT
 BEGIN:VEVENT
@@ -375,7 +375,7 @@ URL:https://www.ticketmaster.com/miraculous-ladybug-cat-noir-the-live-chic
  ago-illinois-03-04-2027/event/0700654EC9BC7CEB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Roger Waters Presents LEGACY - A Pink Floyd Show
+SUMMARY:Roger Waters Presents LEGACY - A Pink Floyd Tribute Show
 DTSTART;TZID=America/Chicago:20270306T200000
 UID:vv1A6ZkfyGkeyGUna@venue-calendar
 DESCRIPTION:Type: Music\nGenre: Rock\nSub-genre: Pop\nTickets: https://www
