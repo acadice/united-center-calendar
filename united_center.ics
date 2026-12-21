@@ -6,36 +6,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:PBR Two-day Package: Ticket Incl Access To All Days (12/19 & 12/20
- /26)
-DTSTART;VALUE=DATE:20261219
-UID:vv1F8Z_8r6uPZd51G@venue-calendar
-DESCRIPTION:Type: Sports\nGenre: Rodeo\nSub-genre: Bullriding\nTickets: ht
- tps://www.ticketmaster.com/pbr-twoday-package-ticket-incl-access-chicago-i
- llinois-12-19-2026/event/0400650787365A9B\n\nTicket is valid for both Decb
- ember 19 and December 20\, 2026 events\, By purchasing tickets to this eve
- nt\, you agree to abide by the health and safety measures in effect at the
-  time of the event. Check back often for updates to your event venue websi
- te as guidelines are subject to change.
-LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL 60612
-URL:https://www.ticketmaster.com/pbr-twoday-package-ticket-incl-access-chi
- cago-illinois-12-19-2026/event/0400650787365A9B
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PBR: Unleash the Beast
-DTSTART;TZID=America/Chicago:20261220T134500
-UID:vv167Zkf6ObZA5A8ad@venue-calendar
-DESCRIPTION:Type: Sports\nGenre: Rodeo\nSub-genre: Bullriding\nTickets: ht
- tps://www.ticketmaster.com/pbr-unleash-the-beast-chicago-illinois-12-20-20
- 26/event/04006507818A4F82\n\nBy purchasing tickets to this event\, you agr
- ee to abide by the health and safety measures in effect at the time of the
-  event. Check back often for updates to your event venue website as guidel
- ines are subject to change.
-LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL 60612
-URL:https://www.ticketmaster.com/pbr-unleash-the-beast-chicago-illinois-12
- -20-2026/event/04006507818A4F82
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Chicago Bulls vs. Detroit Pistons
 DTSTART;TZID=America/Chicago:20261226T190000
 UID:vv178Z_8GkDIYww8@venue-calendar
@@ -1193,5 +1163,15 @@ UID:vv1kvZvPCbGA2SgWC@venue-calendar
 DESCRIPTION:Type: Music\nTickets: https://on.fgtix.com/trk/NBTK
 LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL 60612
 URL:https://on.fgtix.com/trk/NBTK
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Taskmaster Live on Stage
+DTSTART;TZID=America/Chicago:20281206T200000
+UID:vv1A7ZkpfGkdn3JDY@venue-calendar
+DESCRIPTION:Type: Miscellaneous\nTickets: https://www.ticketmaster.com/tas
+ kmaster-live-on-stage-chicago-illinois-12-06-2028/event/04006594EA4A6EF0
+LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL 60612
+URL:https://www.ticketmaster.com/taskmaster-live-on-stage-chicago-illinois
+ -12-06-2028/event/04006594EA4A6EF0
 END:VEVENT
 END:VCALENDAR
