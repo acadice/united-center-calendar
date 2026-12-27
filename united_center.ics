@@ -6,17 +6,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:Chicago Bulls vs. Detroit Pistons
-DTSTART;TZID=America/Chicago:20261226T190000
-UID:vv178Z_8GkDIYww8@venue-calendar
-DESCRIPTION:Type: Sports\nGenre: Basketball\nSub-genre: NBA\nTickets: http
- s://www.ticketmaster.com/chicago-bulls-vs-detroit-pistons-chicago-illinois
- -12-26-2026/event/0400650EE8C32C90
-LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL 60612
-URL:https://www.ticketmaster.com/chicago-bulls-vs-detroit-pistons-chicago-
- illinois-12-26-2026/event/0400650EE8C32C90
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Chicago Blackhawks vs. Philadelphia Flyers
 DTSTART;TZID=America/Chicago:20261227T140000
 UID:vvG18Z_2e8OMNa@venue-calendar
