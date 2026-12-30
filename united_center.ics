@@ -6,17 +6,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:Chicago Blackhawks vs. Vegas Golden Knights
-DTSTART;TZID=America/Chicago:20261229T190000
-UID:vvG18Z_2e8x6Nf@venue-calendar
-DESCRIPTION:Type: Sports\nGenre: Hockey\nSub-genre: NHL\nTickets: https://
- www.ticketmaster.com/chicago-blackhawks-vs-vegas-golden-knights-chicago-il
- linois-12-29-2026/event/040064F0908878D4
-LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL 60612
-URL:https://www.ticketmaster.com/chicago-blackhawks-vs-vegas-golden-knight
- s-chicago-illinois-12-29-2026/event/040064F0908878D4
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Chicago Bulls vs. Boston Celtics
 DTSTART;TZID=America/Chicago:20261230T190000
 UID:vv178Z_8GkDIwewb@venue-calendar
